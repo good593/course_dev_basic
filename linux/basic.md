@@ -138,7 +138,7 @@ touch test.txt
 # 이름변경 
 mv test.txt test1.txt
 ```
-![Alt text](./img/basic/image-16.png)
+![bg right w:600](./img/basic/image-16.png)
 
 ---
 ```shell
@@ -157,7 +157,7 @@ cp test1.txt /root/test1.txt
 ls # 기존 파일 확인 
 ls /root # 복사한 파일 확인 
 ```
-![Alt text](./img/basic/image-18.png)
+![bg right w:600](./img/basic/image-18.png)
 
 ---
 - `-r `: 하위 디렉토리 까지 모두 복사합니다.
@@ -174,7 +174,7 @@ ls /root/tutorial/sample
 ```shell
 rm test1.txt
 ``` 
-![Alt text](./img/basic/image-20.png)
+![bg right w:600](./img/basic/image-20.png)
 
 ---
 - `-r`: 디렉토리 삭제 
@@ -182,5 +182,12 @@ rm test1.txt
 rm -r sample
 ``` 
 ![Alt text](./img/basic/image-21.png)
+
+---
+### [단계13: awk](http://taewan.kim/tip/ps_grep_kill/)
+```shell
+ps -ef | grep java | awk '{print $1,$2,$3,$8}'
+```
+
 
 
