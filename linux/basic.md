@@ -1,5 +1,13 @@
 ---
+style: |
+  img {
+    display: block;
+    float: none;
+    margin-left: auto;
+    margin-right: auto;
+  }
 marp: true
+paginate: true
 ---
 # 기본명령어
 - 리눅스 명령어는 결구 쉘이 제공하는 명령어임 
@@ -62,7 +70,7 @@ ls
 ```shell
 ls -al
 ```
-![Alt text](./img/basic/image-7.png)
+![w:1000](./img/basic/image-7.png)
 
 ---
 ### 단계4: clear
@@ -181,13 +189,5 @@ rm test1.txt
 ```shell
 rm -r sample
 ``` 
-![Alt text](./img/basic/image-21.png)
-
----
-### [단계13: awk](http://taewan.kim/tip/ps_grep_kill/)
-```shell
-ps -ef | grep java | awk '{print $1,$2,$3,$8}'
-```
-
-
+![bg right w:600](./img/basic/image-21.png)
 

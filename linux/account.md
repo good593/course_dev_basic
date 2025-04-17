@@ -68,7 +68,7 @@ touch test_student.txt
 mkdir dir_student
 ls -al # 권한 확인 
 ```
-![w:800](./img/account/image-4.png)
+![bg right w:600](./img/account/image-4.png)
 
 ---
 ### student > 파일 수정 및 읽기 

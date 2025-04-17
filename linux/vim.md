@@ -1,7 +1,17 @@
 ---
+style: |
+  img {
+    display: block;
+    float: none;
+    margin-left: auto;
+    margin-right: auto;
+  }
 marp: true
+paginate: true
 ---
 # [Vim](https://inpa.tistory.com/entry/LINUX-%F0%9F%93%9A-Vi-Vim-%EC%97%90%EB%94%94%ED%84%B0-%EB%8B%A4%EB%A3%A8%EA%B8%B0-%EB%AA%85%EB%A0%B9%EC%96%B4-%F0%9F%92%AF-%EC%A0%95%EB%A6%AC) 
+- 윈도우에서는 메모장을 편집기의 기본으로 지원하는 반면, 리눅스에서는 기본 편집기로 vi 편집기를 지원한다.
+- VIM은 Vi IMproved의 약자 이다. 즉, vi에디터를 업그레이드 시킨 것이 vim에디터라고 생각하면 된다.
 
 ---
 ## [Vim 설치방법](https://happy-jjang-a.tistory.com/167) 
@@ -36,7 +46,7 @@ cat .vimrc # vim 환결설정 내용 확인
 
 ---
 ## Vim 명령어 
-![w:800](./img/vim/image-10.png)
+![w:750](./img/vim/image-10.png)
 
 ---
 ## Vim 3가지 모드 
@@ -107,8 +117,3 @@ vim /etc/hosts
 cat /etc/hosts
 ```
 ![bg right w:600](./img/vim/image1-7.png)
-
----
-# 참고문서 
-- https://inpa.tistory.com/entry/LINUX-%F0%9F%93%9A-Vi-Vim-%EC%97%90%EB%94%94%ED%84%B0-%EB%8B%A4%EB%A3%A8%EA%B8%B0-%EB%AA%85%EB%A0%B9%EC%96%B4-%F0%9F%92%AF-%EC%A0%95%EB%A6%AC
-- https://80000coding.oopy.io/2ba378ee-3bb5-4de1-8a3f-b44c899cccce
